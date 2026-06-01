@@ -23,7 +23,7 @@
             [attr.aria-label]="'nav.login' | translate">
             <!-- Not rendered during SSR: the login form is only useful to interactive human users -->
             @defer {
-              <ds-log-in
+              <ds-log-in [allowedAuthMethods]="allowedAuthMethods"
               [isStandalonePage]="false"></ds-log-in>
             }
           </div>
