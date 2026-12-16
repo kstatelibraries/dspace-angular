@@ -17,6 +17,7 @@ on:
   pull_request:
 
 permissions:
+  id-token: write
   contents: read  #  to fetch code (actions/checkout)
 
 jobs:
